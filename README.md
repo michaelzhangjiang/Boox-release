@@ -4,9 +4,9 @@
 
 ## 最新版本
 
-- 版本：v1.2.0
-- APK 下载：[Boox-v1.2.0-release.apk](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.0/Boox-v1.2.0-release.apk)
-- 发布时间：2026-12-09 01:39 UTC
+- 版本：v1.2.1
+- APK 下载：[Boox-v1.2.1-release.apk](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.1/Boox-v1.2.1-release.apk)
+- 发布时间：2026-12-09 02:24 UTC
 
 ## 安装说明
 
@@ -16,10 +16,9 @@
 
 ## 更新日志
 
-1. 新增 App 内自动检查更新功能，启动后自动检测新版本（24 小时间隔）
-2. 设置页增加「检查更新」手动入口
-3. 发现新版本时弹窗显示版本号与更新日志，支持下载进度显示与一键安装
-4. 基于 GitHub Releases 提供 APK 下载
+1. 实测更新 EdgeTTS 音色列表，移除不可用音色，新增实测可用音色（英文 25 个、中文 8 个）
+2. 基于微软官方最新音色清单实测更新 Azure TTS，英文扩充至 46 个、中文至 38 个（含多语言与方言音色）
+3. 新安装用户默认使用 EdgeTTS 引擎
 
 ---
 
