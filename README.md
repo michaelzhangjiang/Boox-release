@@ -4,10 +4,10 @@
 
 ## 最新版本
 
-- 版本：v1.2.2
-- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.2/Boox-v1.2.2-release.apk)
-- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.2/Boox-v1.2.2-release.apk)
-- 发布时间：2026-12-09 07:55 UTC
+- 版本：v1.2.3
+- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.3/Boox-v1.2.3-release.apk)
+- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.3/Boox-v1.2.3-release.apk)
+- 发布时间：2026-12-09 09:30 UTC
 
 ## 安装说明
 
@@ -17,9 +17,9 @@
 
 ## 更新日志
 
-1. 新增 Gitee 国内镜像下载源，优先使用国内源，失败自动切换 GitHub
-2. APK 下载增加双源重试机制（每源重试 2 次），解决偶发网络错误
-3. 保留缓存复用与完整性校验，避免重复下载
+1. 新增《非商业个人使用许可》：学生、教师、个人免费使用，禁止商用
+2. 用户协议同步更新使用授权与限制条款，老用户将重新确认
+3. 设置页新增「使用许可（非商用）」查看入口
 
 ---
 
