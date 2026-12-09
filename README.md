@@ -7,7 +7,7 @@
 - 版本：v1.2.2
 - APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.2/Boox-v1.2.2-release.apk)
 - 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.2/Boox-v1.2.2-release.apk)
-- 发布时间：2026-12-09 07:10 UTC
+- 发布时间：2026-12-09 07:55 UTC
 
 ## 安装说明
 
