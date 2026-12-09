@@ -4,9 +4,9 @@
 
 ## 最新版本
 
-- 版本：v1.1.0
-- APK 下载：[Boox-v1.1.0-release.apk](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.1.0/Boox-v1.1.0-release.apk)
-- 发布时间：2026-12-09 01:26 UTC
+- 版本：v1.2.0
+- APK 下载：[Boox-v1.2.0-release.apk](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.0/Boox-v1.2.0-release.apk)
+- 发布时间：2026-12-09 01:39 UTC
 
 ## 安装说明
 
@@ -16,12 +16,10 @@
 
 ## 更新日志
 
-1. 修复中文朗读无高亮问题
-2. 优化网页文章排版与图文展示
-3. 修复 EdgeTTS 未读完就切句及句间停顿问题
-4. 修复译文被遮挡、快速翻页频繁请求接口问题
-5. 分段默认值调整为 20，新增子句长度设置（默认 6）
-6. 完成版权、协议与签名合规整改
+1. 新增 App 内自动检查更新功能，启动后自动检测新版本（24 小时间隔）
+2. 设置页增加「检查更新」手动入口
+3. 发现新版本时弹窗显示版本号与更新日志，支持下载进度显示与一键安装
+4. 基于 GitHub Releases 提供 APK 下载
 
 ---
 
