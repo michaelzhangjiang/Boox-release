@@ -4,10 +4,10 @@
 
 ## 最新版本
 
-- 版本：v1.2.3
-- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.3/Boox-v1.2.3-release.apk)
-- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.3/Boox-v1.2.3-release.apk)
-- 发布时间：2026-12-09 09:30 UTC
+- 版本：v1.2.4
+- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.4/Boox-v1.2.4-release.apk)
+- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.4/Boox-v1.2.4-release.apk)
+- 发布时间：2026-12-09 12:35 UTC
 
 ## 安装说明
 
@@ -17,9 +17,10 @@
 
 ## 更新日志
 
-1. 新增《非商业个人使用许可》：学生、教师、个人免费使用，禁止商用
-2. 用户协议同步更新使用授权与限制条款，老用户将重新确认
-3. 设置页新增「使用许可（非商用）」查看入口
+1. 修复悬浮窗模式下物理按钮前进/后退时的重音（声音叠加）问题
+2. MediaPlayer 增加代号机制，阻止旧播放器残留的异步回调启动发声
+3. 物理按键增加重复事件过滤与防抖，避免连续切句
+4. 完成回调去重，防止卸载/错误回调重复触发
 
 ---
 
