@@ -4,10 +4,10 @@
 
 ## 最新版本
 
-- 版本：v1.2.6
-- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.6/Boox-v1.2.6-release.apk)
-- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.6/Boox-v1.2.6-release.apk)
-- 发布时间：2026-12-11 07:54 UTC
+- 版本：v1.2.7
+- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.7/Boox-v1.2.7-release.apk)
+- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.7/Boox-v1.2.7-release.apk)
+- 发布时间：2026-12-11 14:25 UTC
 
 ## 安装说明
 
@@ -17,11 +17,10 @@
 
 ## 更新日志
 
-1. 中文原文不再请求翻译。
-2. 手动切段、复读、物理按键优先复用预生成音频，显著降低播放延迟。
-3. 预生成后续两句原文；ONCE_STOP 预生成中文译文与中文语音，英文播完后无缝播放中文。
-4. 修复中文预生成后子句未生成/未播放的问题。
-5. 优化字幕模式下英文原文与中文译文可见性，并持久化字幕模式。
+1. 修复自动保存阅读进度：取消 200ms 延迟，改为立即同步落盘。
+2. 切后台、按 Home、暂停播放时强制保存进度。
+3. 打开书籍修正越界进度后立即保存，避免重启后回退。
+4. 保持 v1.2.6 的朗读延迟优化、中文原文不翻译、ONCE_STOP 子句完整播放等修复。
 
 ---
 
