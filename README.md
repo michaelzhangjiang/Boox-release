@@ -4,10 +4,10 @@
 
 ## 最新版本
 
-- 版本：v1.2.10
-- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.10/Boox-v1.2.10-release.apk)
-- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.10/Boox-v1.2.10-release.apk)
-- 发布时间：2026-12-12 02:40 UTC
+- 版本：v1.2.11
+- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.11/Boox-v1.2.11-release.apk)
+- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.11/Boox-v1.2.11-release.apk)
+- 发布时间：2026-12-12 04:03 UTC
 
 ## 安装说明
 
@@ -17,7 +17,7 @@
 
 ## 更新日志
 
-1. 删除底部字幕模式，并移除相关无障碍权限入口。 2. 新增透明悬浮窗模式：底色完全透明，文字带阴影，保留拖动、缩放、关闭按钮、双击回前台、锁屏显示和物理按键。 3. 原悬浮窗模式保持半透明底色不变。 4. 旧版本保存的底部字幕设置会自动回退为普通悬浮窗。
+1. 修复中文朗读时原文空格导致的停顿。 2. 朗读前规范化中文文本：移除中文内部空格，保留英文/数字词间空格及中英混排必要空格。 3. Edge TTS 和系统 TTS 根据中文内容使用正确语言设置。 4. 音频缓存按规范化后的文本区分，避免使用旧缓存继续产生停顿。
 
 ---
 
