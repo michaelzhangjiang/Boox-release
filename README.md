@@ -4,10 +4,10 @@
 
 ## 最新版本
 
-- 版本：v1.2.14
-- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.14/Boox-v1.2.14-release.apk)
-- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.14/Boox-v1.2.14-release.apk)
-- 发布时间：2026-12-12 09:16 UTC
+- 版本：v1.2.15
+- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.15/Boox-v1.2.15-release.apk)
+- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.15/Boox-v1.2.15-release.apk)
+- 发布时间：2026-12-12 12:39 UTC
 
 ## 安装说明
 
@@ -17,7 +17,7 @@
 
 ## 更新日志
 
-1. 优化字幕/悬浮窗播放时的高亮跟随：高亮滚出屏幕后会自动回到可见区域。 2. 手动滑动或点击定位后仍保留短暂优先期，不会被立即拉回。 3. 冷却期结束后，如果仍在播放且高亮在屏幕外，会自动恢复跟随。 4. 书籍字幕、网页字幕和电子书字幕均同步支持播放中自动跟随。
+1. 修复锁屏后朗读停止的问题，新增独立朗读前台服务与 WakeLock，锁屏后可继续播放。 2. 修复字幕播放过程中高亮跑出屏幕的问题，播放中会周期性检查并自动滚回可见区域。 3. 播放页右上角新增 TTS 快捷按钮，可查看并快速修改朗读引擎与音色。 4. 快速修改结果与设置页同步保存，切换引擎时播放会自动继续使用新引擎。
 
 ---
 
