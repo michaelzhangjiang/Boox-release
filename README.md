@@ -4,10 +4,10 @@
 
 ## 最新版本
 
-- 版本：v1.2.8
-- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.8/Boox-v1.2.8-release.apk)
-- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.8/Boox-v1.2.8-release.apk)
-- 发布时间：2026-12-12 00:14 UTC
+- 版本：v1.2.9
+- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.9/Boox-v1.2.9-release.apk)
+- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.9/Boox-v1.2.9-release.apk)
+- 发布时间：2026-12-12 01:26 UTC
 
 ## 安装说明
 
@@ -17,7 +17,7 @@
 
 ## 更新日志
 
-1. 新增后台显示三态设置：关闭/悬浮窗/底部字幕，默认开启悬浮窗。 2. 新增底部字幕模式：贴底透明显示、触摸穿透，不影响其它应用交互。 3. 底部字幕模式支持物理/媒体上一首、下一首按键切换段落。 4. 优化阅读进度保存稳定性，切后台或退出时立即落盘。
+1. 修复底部字幕模式后台物理按键失效：设置中开启无障碍权限后，可全局响应已配置的上一/下一段按键，并保留媒体键兜底与去重。 2. 修复中文 TXT 导入乱码：自动识别 UTF-8/GB18030/GB2312/Big5 等编码，并兼容混合编码与少量坏字节。 3. EPUB/MOBI/AZW3/网页文本导入同步使用统一编码识别。 4. 扩充样书目录批量导入验证。
 
 ---
 
