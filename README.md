@@ -4,10 +4,10 @@
 
 ## 最新版本
 
-- 版本：v1.2.9
-- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.9/Boox-v1.2.9-release.apk)
-- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.9/Boox-v1.2.9-release.apk)
-- 发布时间：2026-12-12 01:26 UTC
+- 版本：v1.2.10
+- APK 下载（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.10/Boox-v1.2.10-release.apk)
+- 备用下载：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.10/Boox-v1.2.10-release.apk)
+- 发布时间：2026-12-12 02:40 UTC
 
 ## 安装说明
 
@@ -17,7 +17,7 @@
 
 ## 更新日志
 
-1. 修复底部字幕模式后台物理按键失效：设置中开启无障碍权限后，可全局响应已配置的上一/下一段按键，并保留媒体键兜底与去重。 2. 修复中文 TXT 导入乱码：自动识别 UTF-8/GB18030/GB2312/Big5 等编码，并兼容混合编码与少量坏字节。 3. EPUB/MOBI/AZW3/网页文本导入同步使用统一编码识别。 4. 扩充样书目录批量导入验证。
+1. 删除底部字幕模式，并移除相关无障碍权限入口。 2. 新增透明悬浮窗模式：底色完全透明，文字带阴影，保留拖动、缩放、关闭按钮、双击回前台、锁屏显示和物理按键。 3. 原悬浮窗模式保持半透明底色不变。 4. 旧版本保存的底部字幕设置会自动回退为普通悬浮窗。
 
 ---
 
