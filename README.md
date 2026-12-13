@@ -4,18 +4,18 @@
 
 ## 最新版本
 
-- 版本：v1.2.20
+- 版本：v1.2.21
 - Android 9+ 请使用标准版；Android 8 旧设备请使用兼容版（不含离线翻译）。
-- 发布时间：2026-12-13 08:37 UTC
+- 发布时间：2026-12-13 10:24 UTC
 
 ## 下载地址
 
-- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.20/Boox-v1.2.20-release.apk)
-- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.20/Boox-v1.2.20-release.apk)
-  - 文件名：`Boox-v1.2.20-release.apk`
-- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.20/Boox-v1.2.20-legacy-release.apk)
-- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.20/Boox-v1.2.20-legacy-release.apk)
-  - 文件名：`Boox-v1.2.20-legacy-release.apk`
+- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.21/Boox-v1.2.21-release.apk)
+- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.21/Boox-v1.2.21-release.apk)
+  - 文件名：`Boox-v1.2.21-release.apk`
+- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.21/Boox-v1.2.21-legacy-release.apk)
+- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.21/Boox-v1.2.21-legacy-release.apk)
+  - 文件名：`Boox-v1.2.21-legacy-release.apk`
 
 ## 安装说明
 
@@ -25,8 +25,9 @@
 
 ## 更新日志
 
-1. 修复导入 AZW3/Kindle KF8 书籍显示乱码的问题：改用容错 UTF-8 解码，避免记录边界少量坏字节导致整本误判编码
-2. 修正 MOBI 文本编码字段的读取偏移，正确识别 UTF-8 与 windows-1252 编码
+1. 修复字幕模式下拖动顶部进度条时正文不同步定位的问题
+2. 新增独立的手动跳转事件，普通字幕与网页/PDF 字幕在暂停或播放状态下拖动进度条均能即时定位到对应正文
+3. 目录跳章、点击句子跳转也同步定位
 
 ---
 
