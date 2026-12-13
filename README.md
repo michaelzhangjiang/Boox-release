@@ -4,18 +4,18 @@
 
 ## 最新版本
 
-- 版本：v1.2.18
+- 版本：v1.2.19
 - Android 9+ 请使用标准版；Android 8 旧设备请使用兼容版（不含离线翻译）。
-- 发布时间：2026-12-13 07:33 UTC
+- 发布时间：2026-12-13 07:59 UTC
 
 ## 下载地址
 
-- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.18/Boox-v1.2.18-release.apk)
-- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.18/Boox-v1.2.18-release.apk)
-  - 文件名：`Boox-v1.2.18-release.apk`
-- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.18/Boox-v1.2.18-legacy-release.apk)
-- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.18/Boox-v1.2.18-legacy-release.apk)
-  - 文件名：`Boox-v1.2.18-legacy-release.apk`
+- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.19/Boox-v1.2.19-release.apk)
+- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.19/Boox-v1.2.19-release.apk)
+  - 文件名：`Boox-v1.2.19-release.apk`
+- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.19/Boox-v1.2.19-legacy-release.apk)
+- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.19/Boox-v1.2.19-legacy-release.apk)
+  - 文件名：`Boox-v1.2.19-legacy-release.apk`
 
 ## 安装说明
 
@@ -25,9 +25,10 @@
 
 ## 更新日志
 
-1. PDF 字幕模式按原 PDF 排版展示：每页渲染为图片并保留文字高亮朗读，支持目录跳页
-2. 设置页新增「后台播放保活」引导：一键申请忽略电池优化，跳转自启动/后台数据与 WLAN 休眠设置，帮助解决锁屏黑屏后朗读停止
-3. 提示：切换「系统 TTS」可完全离线朗读，锁屏后不依赖网络更稳定
+1. 修复旧设备（Android 8 如华为 Note8）应用内更新误下载错误安装包导致「解析包错误」的问题
+2. 更新检查排除固定 latest 资产，按版本号+设备类型精确匹配安装包
+3. Android 8 设备强制下载 legacy 兼容版；下载后校验 APK 合法性，非法文件自动丢弃并切换下载源
+4. 包含此前 PDF 原排版字幕展示与后台播放保活设置引导
 
 ---
 
