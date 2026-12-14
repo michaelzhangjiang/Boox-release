@@ -4,18 +4,28 @@
 
 ## 最新版本
 
-- 版本：v1.2.23
+- 版本：v1.2.24
 - Android 9+ 请使用标准版；Android 8 旧设备请使用兼容版（不含离线翻译）。
-- 发布时间：2026-12-13 12:05 UTC
+- 发布时间：2026-12-14 03:19 UTC
 
 ## 下载地址
 
-- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.23/Boox-v1.2.23-release.apk)
-- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.23/Boox-v1.2.23-release.apk)
-  - 文件名：`Boox-v1.2.23-release.apk`
-- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.23/Boox-v1.2.23-legacy-release.apk)
-- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.23/Boox-v1.2.23-legacy-release.apk)
-  - 文件名：`Boox-v1.2.23-legacy-release.apk`
+- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.24/Boox-v1.2.24-release.apk)
+- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.24/Boox-v1.2.24-release.apk)
+  - 文件名：`Boox-v1.2.24-release.apk`
+- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.24/Boox-v1.2.24-legacy-release.apk)
+- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.24/Boox-v1.2.24-legacy-release.apk)
+  - 文件名：`Boox-v1.2.24-legacy-release.apk`
+
+## 离线翻译模型副本（可选）
+
+标准版的离线英译中模型首次使用需联网下载约 52MB。若自动下载失败，可从以下
+双源镜像手动下载模型包，再在 App「设置 → 翻译引擎 → 导入离线模型包」中导入：
+
+- GitHub：[下载 Boox-offline-model-en-zh-Hans-v2.2.zip](https://github.com/michaelzhangjiang/Boox-release/releases/download/offline-model/Boox-offline-model-en-zh-Hans-v2.2.zip)
+- Gitee：[下载 Boox-offline-model-en-zh-Hans-v2.2.zip](https://gitee.com/michaelzhangj/boox-release/releases/download/offline-model/Boox-offline-model-en-zh-Hans-v2.2.zip)
+
+模型文件已校验 SHA-256，与 Mozilla 官方翻译模型一致。兼容版（Android 8）不支持离线翻译。
 
 ## 安装说明
 
@@ -25,9 +35,9 @@
 
 ## 更新日志
 
-1. 彻底修复字幕模式朗读一段时间后高亮文本段不同步显示的问题
-2. 跟随机制重写为基于列表布局信息实时判断，不再依赖段落滚出屏幕后失效的坐标回调，长期朗读稳定跟随
-3. 普通字幕与 PDF/网页字幕均加入周期兜底，字体变化或内容重排后自动拉回高亮位置
+1. 修复悬浮窗/透明悬浮窗朗读时的重音（声音叠加）问题，切句时旧播放器回调彻底失效。
+2. 修复离线翻译模型下载失败：Mozilla 接口变更导致 422，已改用兼容地址。
+3. 离线模型支持失败提示、重试与手动导入模型包（双源提供副本）。
 
 ---
 
