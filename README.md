@@ -4,18 +4,18 @@
 
 ## 最新版本
 
-- 版本：v1.2.25
+- 版本：v1.2.26
 - Android 9+ 请使用标准版；Android 8 旧设备请使用兼容版（不含离线翻译）。
-- 发布时间：2026-12-15 01:33 UTC
+- 发布时间：2026-12-15 03:52 UTC
 
 ## 下载地址
 
-- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.25/Boox-v1.2.25-release.apk)
-- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.25/Boox-v1.2.25-release.apk)
-  - 文件名：`Boox-v1.2.25-release.apk`
-- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.25/Boox-v1.2.25-legacy-release.apk)
-- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.25/Boox-v1.2.25-legacy-release.apk)
-  - 文件名：`Boox-v1.2.25-legacy-release.apk`
+- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.26/Boox-v1.2.26-release.apk)
+- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.26/Boox-v1.2.26-release.apk)
+  - 文件名：`Boox-v1.2.26-release.apk`
+- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.26/Boox-v1.2.26-legacy-release.apk)
+- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.26/Boox-v1.2.26-legacy-release.apk)
+  - 文件名：`Boox-v1.2.26-legacy-release.apk`
 
 ## 离线翻译模型副本（可选）
 
@@ -35,8 +35,10 @@
 
 ## 更新日志
 
-1. 朗读时不再申请音频焦点，其它应用（音乐/视频等）的声音不被停止、不被压低、完全不受影响。
-2. 修复物理按键切换上一段/下一段开始播放时停掉其它应用声音的问题。
+1. 首页、设置页与朗读页全面统一为「暖纸 + 墨绿」方案一视觉风格。
+2. 全局主题改为暖纸墨绿，所有页面/对话框视觉一致。
+3. 首页书架增加阅读进度条，底栏改为悬浮托盘；设置页顶栏重设计。
+4. 界面质感升级：按钮/圆钮/播放键加渐变与高光、柔和阴影，进度条圆点加白边投影，消除毛边。
 
 ---
 
