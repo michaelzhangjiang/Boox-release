@@ -4,18 +4,18 @@
 
 ## 最新版本
 
-- 版本：v1.2.24
+- 版本：v1.2.25
 - Android 9+ 请使用标准版；Android 8 旧设备请使用兼容版（不含离线翻译）。
-- 发布时间：2026-12-14 03:19 UTC
+- 发布时间：2026-12-15 01:33 UTC
 
 ## 下载地址
 
-- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.24/Boox-v1.2.24-release.apk)
-- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.24/Boox-v1.2.24-release.apk)
-  - 文件名：`Boox-v1.2.24-release.apk`
-- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.24/Boox-v1.2.24-legacy-release.apk)
-- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.24/Boox-v1.2.24-legacy-release.apk)
-  - 文件名：`Boox-v1.2.24-legacy-release.apk`
+- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.25/Boox-v1.2.25-release.apk)
+- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.25/Boox-v1.2.25-release.apk)
+  - 文件名：`Boox-v1.2.25-release.apk`
+- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.25/Boox-v1.2.25-legacy-release.apk)
+- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.25/Boox-v1.2.25-legacy-release.apk)
+  - 文件名：`Boox-v1.2.25-legacy-release.apk`
 
 ## 离线翻译模型副本（可选）
 
@@ -35,9 +35,8 @@
 
 ## 更新日志
 
-1. 修复悬浮窗/透明悬浮窗朗读时的重音（声音叠加）问题，切句时旧播放器回调彻底失效。
-2. 修复离线翻译模型下载失败：Mozilla 接口变更导致 422，已改用兼容地址。
-3. 离线模型支持失败提示、重试与手动导入模型包（双源提供副本）。
+1. 朗读时不再申请音频焦点，其它应用（音乐/视频等）的声音不被停止、不被压低、完全不受影响。
+2. 修复物理按键切换上一段/下一段开始播放时停掉其它应用声音的问题。
 
 ---
 
