@@ -4,18 +4,18 @@
 
 ## 最新版本
 
-- 版本：v1.2.30
+- 版本：v1.2.31
 - Android 9+ 请使用标准版；Android 8 旧设备请使用兼容版（不含离线翻译）。
-- 发布时间：2026-12-16 01:35 UTC
+- 发布时间：2026-12-16 02:16 UTC
 
 ## 下载地址
 
-- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.30/Boox-v1.2.30-release.apk)
-- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.30/Boox-v1.2.30-release.apk)
-  - 文件名：`Boox-v1.2.30-release.apk`
-- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.30/Boox-v1.2.30-legacy-release.apk)
-- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.30/Boox-v1.2.30-legacy-release.apk)
-  - 文件名：`Boox-v1.2.30-legacy-release.apk`
+- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.31/Boox-v1.2.31-release.apk)
+- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.31/Boox-v1.2.31-release.apk)
+  - 文件名：`Boox-v1.2.31-release.apk`
+- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.31/Boox-v1.2.31-legacy-release.apk)
+- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.31/Boox-v1.2.31-legacy-release.apk)
+  - 文件名：`Boox-v1.2.31-legacy-release.apk`
 
 ## 离线翻译模型副本（可选）
 
@@ -35,7 +35,7 @@
 
 ## 更新日志
 
-1. 修复悬浮窗/ONCE_STOP 模式下多个语音同时播放的重音问题：新增统一播放会话，切句或暂停时取消旧朗读链并停止所有在播声音。2. System TTS 改为在当前协程串行等待，旧 utterance 可被新朗读或 stop 主动结束，不再残留隐形旧句。3. ONCE_STOP 英文/中文/短语各阶段加入会话校验，旧流程被抢占后立即退出。
+1. 彻底修复纯文本/TXT/JSON 路径中的 C1 控制字符残留：0x93/0x94/0x92 统一还原为正常引号，解决设备上显示为 。/7/., 等奇怪符号的问题。2. 解析缓存升级到 v14，自动清除旧缓存中残留的坏字符文本。3. 新增纯文本 C1 控制字符归一化回归测试。
 
 ---
 
