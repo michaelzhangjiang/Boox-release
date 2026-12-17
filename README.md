@@ -4,18 +4,18 @@
 
 ## 最新版本
 
-- 版本：v1.2.33
+- 版本：v1.2.34
 - Android 9+ 请使用标准版；Android 8 旧设备请使用兼容版（不含离线翻译）。
-- 发布时间：2026-12-17 04:18 UTC
+- 发布时间：2026-12-17 12:04 UTC
 
 ## 下载地址
 
-- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.33/Boox-v1.2.33-release.apk)
-- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.33/Boox-v1.2.33-release.apk)
-  - 文件名：`Boox-v1.2.33-release.apk`
-- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.33/Boox-v1.2.33-legacy-release.apk)
-- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.33/Boox-v1.2.33-legacy-release.apk)
-  - 文件名：`Boox-v1.2.33-legacy-release.apk`
+- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.34/Boox-v1.2.34-release.apk)
+- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.34/Boox-v1.2.34-release.apk)
+  - 文件名：`Boox-v1.2.34-release.apk`
+- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.34/Boox-v1.2.34-legacy-release.apk)
+- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.34/Boox-v1.2.34-legacy-release.apk)
+  - 文件名：`Boox-v1.2.34-legacy-release.apk`
 
 ## 离线翻译模型副本（可选）
 
@@ -35,7 +35,7 @@
 
 ## 更新日志
 
-1. 新增媒体库：支持本地音视频单文件导入与 HTTPS 网络媒体 URL；2. 字幕支持同目录 srt/vtt/ass 外挂字幕、媒体内嵌轨道与 OpenSubtitles 安全下载（HTTPS/token/哈希校验）；3. 媒体原声播放，按字幕时间轴高亮，支持原文/译文/双语、单句循环、A-B 复读、上下句跳转、倍速与后台音频；4. 英文字幕混合翻译：前后各 5 句预取、缺句补译并缓存；5. 媒体播放与 TTS 严格互斥，悬浮字幕复用现有体验；6. 修复 ASS 内联标签解析与 lint 问题。
+1. 新增媒体库：支持本地音视频单文件导入与 HTTPS 网络媒体 URL；2. 字幕支持同目录 srt/vtt/ass/lrc 外挂字幕、媒体内嵌轨道与 OpenSubtitles 安全下载；3. 修复 Downloads/SAF 导入时同目录字幕无法自动识别的问题；4. 媒体原声播放，按字幕时间轴高亮，支持原文/译文/双语、单句循环、上一条/下一条、倍速；5. 英文字幕自动译文与缓存，LRC 内嵌中英双语直接显示；6. 播放控件对齐电子书朗读页，移除 A-B，支持物理按键切句；7. 新增横屏沉浸式播放布局，横竖屏自动切换，字幕叠加在底部；8. 媒体库删除仅移除记录，不删除本地文件；9. 修复媒体前台服务、悬浮窗互斥与顶部页签样式。
 
 ---
 
