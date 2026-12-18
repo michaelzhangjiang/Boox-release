@@ -4,18 +4,18 @@
 
 ## 最新版本
 
-- 版本：v1.2.35
+- 版本：v1.2.36
 - Android 9+ 请使用标准版；Android 8 旧设备请使用兼容版（不含离线翻译）。
-- 发布时间：2026-12-17 15:04 UTC
+- 发布时间：2026-12-18 03:17 UTC
 
 ## 下载地址
 
-- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.35/Boox-v1.2.35-release.apk)
-- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.35/Boox-v1.2.35-release.apk)
-  - 文件名：`Boox-v1.2.35-release.apk`
-- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.35/Boox-v1.2.35-legacy-release.apk)
-- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.35/Boox-v1.2.35-legacy-release.apk)
-  - 文件名：`Boox-v1.2.35-legacy-release.apk`
+- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.36/Boox-v1.2.36-release.apk)
+- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.36/Boox-v1.2.36-release.apk)
+  - 文件名：`Boox-v1.2.36-release.apk`
+- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.36/Boox-v1.2.36-legacy-release.apk)
+- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.36/Boox-v1.2.36-legacy-release.apk)
+  - 文件名：`Boox-v1.2.36-legacy-release.apk`
 
 ## 离线翻译模型副本（可选）
 
@@ -35,11 +35,12 @@
 
 ## 更新日志
 
-v1.2.35
-- 媒体库音频播放界面改为与电子书朗读界面一致：译/幕/音顶部按钮、细进度条、字号调节、字幕分段高亮与译文同步，直接播放音频原声（不使用 TTS）。
-- 音频直接使用字幕自带分段，不重新切分子句；点击字幕可跳转。
-- 视频播放界面保持现状不变。
-- 修复同目录外挂字幕自动识别、媒体库删除不删除本地文件、横竖屏自动切换等历史问题。
+v1.2.36
+- 修复媒体播放时悬浮窗在前台反复弹出：对齐电子书朗读的前后台门控，前台不显示、后台关闭后切句不再弹出。
+- 修复电子书子句朗读在英文/中文子句间卡停：统一带会话校验与超时的等待，子句就绪等待从30秒降至1.5秒，失败快速跳过，衔接更流畅。
+- 媒体库移除 token 输入框，在线字幕入口在无凭据时给出友好提示，不再暴露技术细节。
+- 统一书架与媒体库删除交互：媒体卡片改为长按弹出移除确认（本地文件不会被删除）。
+- 导入本地媒体不再复制整文件到本地，直接从原始路径/网络路径读取播放，同目录字幕仍自动识别。
 
 ---
 
