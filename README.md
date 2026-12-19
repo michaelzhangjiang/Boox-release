@@ -4,18 +4,18 @@
 
 ## 最新版本
 
-- 版本：v1.2.42
+- 版本：v1.2.43
 - Android 9+ 请使用标准版；Android 8 旧设备请使用兼容版（不含离线翻译）。
-- 发布时间：2026-12-18 14:46 UTC
+- 发布时间：2026-12-19 00:12 UTC
 
 ## 下载地址
 
-- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.42/Boox-v1.2.42-release.apk)
-- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.42/Boox-v1.2.42-release.apk)
-  - 文件名：`Boox-v1.2.42-release.apk`
-- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.42/Boox-v1.2.42-legacy-release.apk)
-- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.42/Boox-v1.2.42-legacy-release.apk)
-  - 文件名：`Boox-v1.2.42-legacy-release.apk`
+- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.43/Boox-v1.2.43-release.apk)
+- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.43/Boox-v1.2.43-release.apk)
+  - 文件名：`Boox-v1.2.43-release.apk`
+- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.43/Boox-v1.2.43-legacy-release.apk)
+- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.43/Boox-v1.2.43-legacy-release.apk)
+  - 文件名：`Boox-v1.2.43-legacy-release.apk`
 
 ## 离线翻译模型副本（可选）
 
@@ -35,7 +35,7 @@
 
 ## 更新日志
 
-1. 修复授权存储根目录后 SD 卡深层子目录字幕无法识别：改为按媒体 documentId 精确推导同目录字幕的 document URI 并直接读取，不再受遍历深度限制`n2. 授权字幕文件夹后自动批量匹配所有缺字幕媒体`n3. 继承此前修复：横屏播放优化、底栏统一、媒体免复制导入
+1. 修复更新检测：优先使用 Gitee 国内源，GitHub 作为兜底，解决国内网络下检测不到新版本的问题；2. 修复检查失败仍记录检查时间导致 24 小时内不再重试的问题，手动检查不再误报当前已是最新版本。
 
 ---
 
