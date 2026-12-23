@@ -4,18 +4,18 @@
 
 ## 最新版本
 
-- 版本：v1.2.46
+- 版本：v1.2.47
 - Android 9+ 请使用标准版；Android 8 旧设备请使用兼容版（不含离线翻译）。
-- 发布时间：2026-12-19 14:03 UTC
+- 发布时间：2026-12-23 02:49 UTC
 
 ## 下载地址
 
-- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.46/Boox-v1.2.46-release.apk)
-- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.46/Boox-v1.2.46-release.apk)
-  - 文件名：`Boox-v1.2.46-release.apk`
-- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.46/Boox-v1.2.46-legacy-release.apk)
-- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.46/Boox-v1.2.46-legacy-release.apk)
-  - 文件名：`Boox-v1.2.46-legacy-release.apk`
+- 标准版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.47/Boox-v1.2.47-release.apk)
+- 标准版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.47/Boox-v1.2.47-release.apk)
+  - 文件名：`Boox-v1.2.47-release.apk`
+- 旧设备兼容版（国内推荐）：[github.com](https://github.com/michaelzhangjiang/Boox-release/releases/download/v1.2.47/Boox-v1.2.47-legacy-release.apk)
+- 旧设备兼容版（备用）：[gitee.com](https://gitee.com/michaelzhangj/boox-release/releases/download/v1.2.47/Boox-v1.2.47-legacy-release.apk)
+  - 文件名：`Boox-v1.2.47-legacy-release.apk`
 
 ## 离线翻译模型副本（可选）
 
@@ -35,7 +35,9 @@
 
 ## 更新日志
 
-1. 媒体 ONCE_STOP 重播时提前预合成中文译文语音，原音频播完后零等待直接播放译文，消除约两秒的停顿；2. 预合成缓存随切句/暂停及时作废，避免旧句译文残留。
+1. 修复电子书 ONCE_STOP 双击切上一段后英文与译文无声的问题
+2. 提前并发生成子句译文与音频并即时写回缓存，消除子句间等待与数秒停顿
+3. 增强 ONCE_STOP 缓存并发读写线程安全
 
 ---
 
